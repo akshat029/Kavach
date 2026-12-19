@@ -2393,6 +2393,7 @@ hellosherpa.com
 helpshift.com
 hentaicounter.com
 henwilkson.com
+hermes-api.learnings.ai
 herogrid.com
 hexagon-analytics.com
 heymatic.com
@@ -2878,7 +2879,6 @@ livetrafficfeed.com
 livewebstats.dk
 ljc.coupang.com
 lk.vectoranalytics.ru
-lklfwu-inapps.appsflyersdk.com
 lloogg.com
 lltrck.com
 lmepbq.com
