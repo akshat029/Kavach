@@ -1684,6 +1684,7 @@ dlog.perfectworldgames.com
 dls-ddc.dqa.samsung.com
 dm.pstatp.com
 dm.slim01.jp
+dm.slim02.jp
 dmanalytics1.com
 dmdi.pl
 dmkt.point-ad-game.com
@@ -2107,7 +2108,6 @@ foreseeresults.com
 forkcdn.com
 formalyzer.com
 formisimo.com
-forter.com
 fortnitechat.site
 fortvision.com
 fouanalytics.com
@@ -4786,6 +4786,7 @@ surfcounters.com
 surveyscout.com
 surveywriter.com
 survicate.com
+svc.trueprofit.io
 svibeacon.onezapp.com
 svtrd.com
 swetrix.org
@@ -5338,7 +5339,6 @@ trueanthem.com
 truehits.in.th
 truehits.net
 truehits3.gits.net.th
-trueprofit.io
 trueroas.io
 trugaze.io
 trusted-collector-bk.tmocce.com
